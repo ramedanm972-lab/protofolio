@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="crud">
+    <header class="heed">
+      <h1>Mohamed</h1>
+      <h2>Product Management System</h2>
+    </header>
+
+    <section class="inbut">
+      <input id="title" type="text" placeholder="Product Title">
+      <div class="data">
+        <input onkeyup="gettotal()" id="price" type="number" placeholder="Price">
+        <input onkeyup="gettotal()" id="taxes" type="number" placeholder="Taxes">
+        <input onkeyup="gettotal()" id="ads" type="number" placeholder="Ads">
+        <input onkeyup="gettotal()" id="discount" type="number" placeholder="Discount">
+        <small id="total">Total: 0</small>
+      </div>
+      <input id="count" type="number" placeholder="Count">
+      <input id="category" type="text" placeholder="Category">
+      <button id="create">Create</button>
+    </section>
+
+    <section class="out">
+      <input id="search" type="text" placeholder="Search...">
+      <div class="click">
+        <button id="sname">Search by Name</button>
+        <button id="scategory">Search by Category</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th><th>Price</th><th>Taxes</th><th>Ads</th>
+            <th>Discount</th><th>Total</th><th>Count</th><th>Category</th>
+            <th>Update</th><th>Delete</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+      <div id="deleteAllBtn"></div>
+    </section>
+  </div>
+
+  <script src="nn.js"></script>
+</body>
+</html>
